@@ -1,0 +1,7 @@
+[package]
+name = "straight-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+num-complex.workspace = true

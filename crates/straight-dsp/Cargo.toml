@@ -1,0 +1,8 @@
+[package]
+name = "straight-dsp"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+straight-core.workspace = true
+realfft.workspace = true
