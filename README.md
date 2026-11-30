@@ -25,5 +25,5 @@ The resampler ignores unknown flags. It accepts PCM and IEEE floating-point WAV 
 
 ## Acknowledgments
 
-The vocoder is based on the original legacy STRAIGHT implementation published by Hideki Kawahara. [Upstream repository](https://github.com/HidekiKawahara/legacy_STRAIGHT)
-The Rust port of legacy STRAIGHT used in straight4utau was adapted from the original MATLAB code by [atlantida67](https://github.com/atlantida67).
+- The vocoder is based on the original legacy STRAIGHT implementation published by Hideki Kawahara. [Upstream repository](https://github.com/HidekiKawahara/legacy_STRAIGHT)
+- The Rust port of legacy STRAIGHT used in straight4utau was adapted from the original MATLAB code by [atlantida67](https://github.com/atlantida67).
